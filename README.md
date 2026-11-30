@@ -1,5 +1,5 @@
-<!--
-owner: badrston734-byte
+﻿<!--
+owner: badr-errabyiy
 last-reviewed: 2026-11-30
 review-triggers: new publication, conference talk, public repo release, affiliation change
 -->
@@ -23,10 +23,10 @@ review-triggers: new publication, conference talk, public repo release, affiliat
 
 | Repository | Scope | Stack |
 | :--- | :--- | :--- |
-| [tsad-adm1-modeling](https://github.com/badrston734-byte/tsad-adm1-modeling) | Decoupled two-stage anaerobic digestion (R1 BioH₂ + R2 CH₄) kinetic & energy balance toolkit | Python |
-| [bioreactor-comsol-cfd](https://github.com/badrston734-byte/bioreactor-comsol-cfd) | Bioreactor hydrodynamics, mixing power ($P/V$), $k_L a$ correlations & COMSOL parameter-sweep utilities | COMSOL, Python |
-| [bioreactor-parametric-cad](https://github.com/badrston734-byte/bioreactor-parametric-cad) | Parametric 3D bioreactor sizing (ASME VIII-1), TSAD 1:3 pilot geometry & BOM automation | CadQuery, Python |
-| [bioprocess-pinns](https://github.com/badrston734-byte/bioprocess-pinns) | Physics-Informed Neural Network (PINN/PIRNN) residual losses & kinetic emulation for anaerobic digestion | Python, PyTorch |
+| [tsad-adm1-modeling](https://github.com/badr-errabyiy/tsad-adm1-modeling) | Decoupled two-stage anaerobic digestion (R1 BioH₂ + R2 CH₄) kinetic & energy balance toolkit | Python |
+| [bioreactor-comsol-cfd](https://github.com/badr-errabyiy/bioreactor-comsol-cfd) | Bioreactor hydrodynamics, mixing power ($P/V$), $k_L a$ correlations & COMSOL parameter-sweep utilities | COMSOL, Python |
+| [bioreactor-parametric-cad](https://github.com/badr-errabyiy/bioreactor-parametric-cad) | Parametric 3D bioreactor sizing (ASME VIII-1), TSAD 1:3 pilot geometry & BOM automation | CadQuery, Python |
+| [bioprocess-pinns](https://github.com/badr-errabyiy/bioprocess-pinns) | Physics-Informed Neural Network (PINN/PIRNN) residual losses & kinetic emulation for anaerobic digestion | Python, PyTorch |
 
 ---
 
